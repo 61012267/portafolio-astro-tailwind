@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Modal from "../components/Modal.astro";
+---
+
+<BaseLayout title="Proyectos">
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Proyecto 1 -->
+    <div class="bg-white shadow rounded-lg overflow-hidden">
+      <img src="/img/uwu.png" alt="Proyecto 1"
+        class="w-full h-40 object-cover cursor-pointer"
+        onclick="document.getElementById('modalProyecto1').classList.remove('hidden')" />
+      <div class="p-4">
+        <h2 class="text-lg font-bold">Proyecto 1 - Beneficencia</h2>
+        <p class="text-gray-600">Sistema web en Vercel.</p>
+      </div>
+    </div>
+
+    <!-- Proyecto 2 -->
+    <div class="bg-white shadow rounded-lg overflow-hidden">
+      <img src="/img/figma.png" alt="Proyecto 2"
+        class="w-full h-40 object-cover cursor-pointer"
+        onclick="document.getElementById('modalProyecto2').classList.remove('hidden')" />
+      <div class="p-4">
+        <h2 class="text-lg font-bold">Proyecto 2 - Figma</h2>
+        <p class="text-gray-600">Prototipo interactivo.</p>
+      </div>
+    </div>
+
+    <!-- Proyecto 3 -->
+    <div class="bg-white shadow rounded-lg overflow-hidden">
+      <img src="/img/turismo.png" alt="Proyecto 3"
+        class="w-full h-40 object-cover cursor-pointer"
+        onclick="document.getElementById('modalProyecto3').classList.remove('hidden')" />
+      <div class="p-4">
+        <h2 class="text-lg font-bold">Proyecto 3 - GitHub</h2>
+        <p class="text-gray-600">Repositorio en GitHub.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modales -->
+  <Modal id="modalProyecto1" title="Proyecto 1 - Beneficencia" src="https://proyecto1-brown-alpha.vercel.app" />
+  <Modal id="modalProyecto2" title="Proyecto 2 - Figma" src="https://embed.figma.com/proto/SHFoAdvENPBcNLrkWch56g/Untitled?node-id=159-295&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A91&embed-host=share" />
+  <Modal id="modalProyecto3" title="Proyecto 3 - GitHub" src="https://github.com/tuusuario/tu-proyecto" />
+</BaseLayout>

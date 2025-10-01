@@ -1,0 +1,33 @@
+---
+const { title = "Mi Portafolio" } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body class="font-sans bg-gray-50 text-gray-900">
+    <header class="bg-gray-800 text-white p-4">
+      <nav class="container mx-auto flex justify-between items-center">
+        <a href="/" class="text-xl font-bold">Mi Portafolio</a>
+        <ul class="flex gap-6">
+          <li><a href="/sobre-mi" class="hover:text-gray-300">Sobre mí</a></li>
+          <li><a href="/habilidades" class="hover:text-gray-300">Habilidades</a></li>
+          <li><a href="/proyectos" class="hover:text-gray-300">Proyectos</a></li>
+          <li><a href="/contacto" class="hover:text-gray-300">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container mx-auto py-10">
+      <slot />
+    </main>
+
+    <footer class="bg-gray-900 text-white text-center py-4">
+      © {new Date().getFullYear()} Mi Portafolio
+    </footer>
+  </body>
+</html>
